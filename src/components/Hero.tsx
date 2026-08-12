@@ -53,13 +53,12 @@ export function Hero() {
           {/* <span className="inline-block rounded-full border border-secondary bg-card/80 px-4 py-1 text-[11px] tracking-[0.3em] text-primary uppercase">
             Chennai · Est. 1999
           </span> */}
-          <h1 className="mt-5 font-display text-4xl leading-tight text-primary sm:text-6xl">
+          <h1 className="mt- font-display text-4xl leading-tight text-primary sm:text-6xl">
             Sree Pavan Caterers
           </h1>
           {/* <p className="mt-4 max-w-md text-base text-foreground/80 sm:text-lg">
-            Traditional Taste. Royal Experience. Feasts fit for a giant appetite — cooked on wood
-            fire, served on banana leaf.
-          </p> */}
+            Traditional food, prepared for your celebration. Choose your dishes, customize your menu, and let us handle the feast..
+          </p>  */}
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               to="/menu"

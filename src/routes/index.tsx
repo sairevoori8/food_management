@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Hero } from "@/components/Hero";
+import { Hero } from "../components/Hero";
 import { ServicesSection } from "@/components/ServicesSection";
 import { Milestones } from "@/components/Milestones";
 

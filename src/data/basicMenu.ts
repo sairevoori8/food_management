@@ -1,0 +1,16 @@
+export const BASIC_MENU: string[][] = [
+  ["Starters", "Paneer Tikka"],
+  ["Starters", "Gobi 65"],
+  ["Chaat", "Pani Puri"],
+  ["Main Course", "Curries", "Paneer Butter Masala"],
+  ["Main Course", "Dal", "Dal Tadka"],
+  ["Main Course", "Vegetables", "Mixed Veg Kurma"],
+  ["Rice & Biryani", "Biryani", "Hyderabadi Veg Biryani"],
+  ["Rice & Biryani", "Rice", "Jeera Rice"],
+  ["Breads", "Butter Naan"],
+  ["Sides & Accompaniments", "Boondi Raita"],
+  ["Sides & Accompaniments", "Green Salad"],
+  ["Sweets", "Gulab Jamun"],
+  ["Desserts", "Ice Cream"],
+  ["Beverages", "Cold", "Buttermilk"],
+];
